@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pákó's Kombiné-Rush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🎤 Pákó's Kombiné-Rush 🎤</h1>
+            <div class="stats">
+                <div class="stat">
+                    <span class="label">👏 Applaus:</span>
+                    <span id="applaus">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">💿 CD-Verkäufe:</span>
+                    <span id="cds">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">🔥 Kombo:</span>
+                    <span id="combo">0</span>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="1200" height="500"></canvas>
+
+        <div class="beat-bar-container">
+            <div id="beatBar" class="beat-bar">
+                <div class="beat-target"></div>
+            </div>
+            <div class="beat-instruction">
+                Drücke LEERTASTE im Takt von "Kombiné, csipkés kombiné"! 🎵
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn-primary">Spiel starten!</button>
+        </div>
+
+        <div id="gameOverScreen" class="game-over" style="display:none;">
+            <h2>Happy Birthday Martin!!!!</h2>
+            <img src="pako-cover.png" alt="Pákó Fekete - Kombiné" class="pako-cover">
+            <p id="pakoQuote" class="pako-quote"></p>
+            <div class="final-score">
+                <p>👏 Applaus: <span id="finalApplaus"></span></p>
+                <p>💿 CD-Verkäufe: <span id="finalCDs"></span></p>
+                <p>🔥 Beste Kombo: <span id="finalCombo"></span></p>
+            </div>
+            <button id="restartBtn" class="btn-secondary">Nochmal versuchen</button>
+        </div>
+
+        <div class="instructions">
+            <h3>Steuerung:</h3>
+            <p>⬆️ Pfeiltaste HOCH = Springen</p>
+            <p>⬇️ Pfeiltaste RUNTER = Ducken</p>
+            <p>⎵ LEERTASTE = Beat treffen (im goldenen Bereich!)</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
