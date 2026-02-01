@@ -2,13 +2,27 @@
 
 Ein humorvoller Browser-basierter Side-Scroller mit Rhythm-Game-Elementen!
 
-## 🎮 So spielst du
+**🎮 [JETZT ONLINE SPIELEN!](https://rhiiiino.github.io/pakos-kombine-rush/)**
 
-1. Öffne `index.html` in deinem Browser
-2. Klicke auf "Spiel starten!"
-3. 🎵 Der "Kombiné"-Song von Fekete Pákó beginnt zu spielen (Endlosschleife)!
-4. Überlebe so lange wie möglich im Takt der Musik!
-5. Beim Neustart läuft die Musik einfach weiter (kein Neustart des Songs)
+---
+
+## 🌐 Online spielen
+
+Spiele das Spiel direkt in deinem Browser:
+👉 **https://rhiiiino.github.io/pakos-kombine-rush/**
+
+## 💻 Lokal spielen
+
+1. Repository klonen: `git clone https://github.com/Rhiiiino/pakos-kombine-rush.git`
+2. Öffne `index.html` in deinem Browser
+3. Fertig! Keine Installation nötig.
+
+## 🎮 Spielanleitung
+
+1. Klicke auf "Spiel starten!"
+2. 🎵 Der "Kombiné"-Song von Fekete Pákó beginnt zu spielen (Endlosschleife)!
+3. Überlebe so lange wie möglich im Takt der Musik!
+4. Beim Neustart läuft die Musik einfach weiter (kein Neustart des Songs)
 
 ## ⌨️ Steuerung
 
@@ -84,4 +98,15 @@ Wenn Pákó ein Hindernis trifft (ohne Schutz), erscheint der **"Happy Birthday 
 - Boss-Kämpfe gegen "Super-Hater"
 - Mehrspielermodus
 
+## 📦 Repository
+
+- **GitHub:** https://github.com/Rhiiiino/pakos-kombine-rush
+- **Live Demo:** https://rhiiiino.github.io/pakos-kombine-rush/
+- **Lizenz:** Freies Projekt
+- **Erstellt:** 2026 - Happy Birthday Martin! 🎂
+
 ## 🎵 Viel Spaß beim Kombiné-Rushen! 🎵
+
+---
+
+*Made with ❤️ and lots of Kombiné* 🎤✨
